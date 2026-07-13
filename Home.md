@@ -2,7 +2,7 @@
 
 Welcome to the Soterios wiki.
 
-Soterios is an open-source, local-first desktop security and maintenance toolkit designed to help users scan, audit, monitor, and maintain their systems while keeping privacy as a priority.
+Soterios is an open-source, local-first desktop security and maintenance platform designed to help users scan, audit, monitor, and maintain their systems while keeping privacy as a priority.
 
 Unlike many security utilities, Soterios is built around a simple principle:
 
@@ -130,8 +130,6 @@ These requests only happen when you use the related features.
 Download the latest release from GitHub:
 
 - Windows → `.exe` installer
-- macOS → `.dmg`
-- Linux → `.AppImage`
 
 ---
 

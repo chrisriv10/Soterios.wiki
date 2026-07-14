@@ -1,182 +1,40 @@
-# Soterios Documentation
+# Soterios Wiki
 
-Welcome to the Soterios documentation.
+Version-controlled wiki source for [Soterios](https://github.com/chrisriv10/Soterios). These pages mirror the [GitHub Wiki](https://github.com/chrisriv10/Soterios/wiki) and can be synced by maintainers.
 
-Soterios is an open-source, local-first desktop security and maintenance platform designed to help users scan, audit, monitor, and maintain their systems while keeping privacy a priority.
+## User guides
 
-> Your system information stays on your machine.
+- [Installation](Installation.md) — requirements, download, update, uninstall
+- [Dashboard](Dashboard.md) — health score, status cards, workflow
+- [Malware Scanning](Scanning.md) — scan types, scheduling, reports, cancellation
+- [Quarantine](Quarantine.md) — restore, delete, bulk actions
+- [System Audits](Audits.md) — Windows security checks
+- [System Tools](System-Tools.md) — maintenance utilities
+- [Process and Network Monitoring](Process-and-Network-Monitoring.md) — processes, connections, firewall
+- [Password Security](Password-Security.md) — generator, strength checker, breach checks
 
-Soterios performs security analysis locally and does not include telemetry or analytics unless explicitly enabled. 
+## Privacy and support
 
----
+- [Privacy and Security](Privacy-and-Security.md) — local-first model, external services, data paths
+- [Troubleshooting](Troubleshooting.md) — common issues and FAQ
+- [Glossary](Glossary.md) — security and app terminology
 
-# Getting Started
+## Developer documentation
 
-New to Soterios?
+- [Development Guide](Development.md) — setup, architecture, contributing
 
-Start here:
+## Syncing to GitHub Wiki
 
-1. Install Soterios
-2. Complete the first launch setup
-3. Run an initial security scan
-4. Review your system security status
+Maintainers can copy pages to the wiki git repository:
 
-📥 [Installation Guide](Installation.md)
+```bash
+git clone https://github.com/chrisriv10/Soterios.wiki.git
+cp docs/wiki/*.md Soterios.wiki/
+cd Soterios.wiki
+git add .
+git commit -m "Sync wiki from docs/wiki"
+git push
+```
 
----
+GitHub Wiki uses page names without the `.md` extension in links (e.g., `[Installation](Installation)`).
 
-# Core Features
-
-## 🛡️ Security Dashboard
-
-View your overall system security status:
-
-- Security health score
-- Active warnings
-- Scan status
-- Protection status
-- Security recommendations
-
-Learn more:
-
-➡️ [Dashboard](Dashboard.md)
-
----
-
-## 🔍 Malware Scanning
-
-Scan your system using ClamAV:
-
-- Quick scans
-- Full system scans
-- Custom folder scans
-- Scan progress tracking
-- Threat quarantine
-- Scan reports
-
-Learn more:
-
-➡️ [Scanning](Scanning.md)
-
----
-
-## 📊 System Auditing
-
-Review important Windows security settings:
-
-- Windows Defender status
-- User Account Control (UAC)
-- Windows Update status
-- BitLocker status
-- Secure Boot status
-- PowerShell security policies
-
-Learn more:
-
-➡️ [System Audits](Audits.md)
-
----
-
-## ⚙️ System Tools
-
-Maintain and inspect your computer:
-
-- Temporary file cleanup
-- Disk usage reports
-- Large file finder
-- Startup item inspection
-- Browser cache reports
-- Windows services reports
-- Network reports
-
-Learn more:
-
-➡️ [System Tools](System-Tools.md)
-
----
-
-## 🔌 Process & Network Monitoring
-
-Inspect system activity:
-
-- Running processes
-- Process risk ranking
-- CPU and memory usage
-- Active network connections
-- Network interface activity
-
-Learn more:
-
-➡️ [Process & Network Monitoring](Process-and-Network-Monitoring.md)
-
----
-
-## 🔐 Password Security
-
-Improve account security:
-
-- Secure password generation
-- Password strength analysis
-- Known breach checks
-- Privacy-preserving password lookups
-
-Learn more:
-
-➡️ [Password Security](Password-Security.md)
-
----
-
-# Privacy
-
-Soterios follows a local-first design.
-
-Security analysis happens on your device, and Soterios does not collect:
-
-- Usage analytics
-- Telemetry
-- Personal system information
-- Scan history uploads
-
-Learn more:
-
-➡️ [Privacy and Security](Privacy-and-Security.md)
-
----
-
-# Documentation
-
-## User Guides
-
-- [Installation Guide](Installation.md)
-- [Dashboard](Dashboard.md)
-- [Running Scans](Scanning.md)
-- [Quarantine Management](Quarantine.md)
-- [System Audits](Audits.md)
-- [System Tools](System-Tools.md)
-- [Process and Network Monitoring](Process-and-Network-Monitoring.md)
-- [Password Security](Password-Security.md)
-
-## Support
-
-- [Troubleshooting](Troubleshooting.md)
-- [Glossary](Glossary.md)
-
-## Development
-
-- [Development Guide](Development.md)
-
----
-
-# Contributing
-
-Soterios is open-source and welcomes contributions.
-
-You can help by:
-
-- Reporting bugs
-- Suggesting features
-- Improving documentation
-- Submitting code changes
-- Reviewing security improvements
-
-See the [Development Guide](Development.md) for more information.

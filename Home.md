@@ -1,51 +1,68 @@
 # Soterios Documentation
 
-Welcome to the Soterios wiki.
+Welcome to the Soterios documentation.
 
-Soterios is an open-source, local-first desktop security and maintenance platform designed to help users scan, audit, monitor, and maintain their systems while keeping privacy as a priority.
-
-Unlike many security utilities, Soterios is built around a simple principle:
+Soterios is an open-source, local-first desktop security and maintenance platform designed to help users scan, audit, monitor, and maintain their systems while keeping privacy a priority.
 
 > Your system information stays on your machine.
 
-Soterios does not include telemetry or analytics. External connections only happen when you use features that require online services.
+Soterios performs security analysis locally and does not include telemetry or analytics unless explicitly enabled. 
 
 ---
 
-# Overview
+# Getting Started
 
-Soterios provides a unified dashboard for security checks, malware scanning, system inspection, and maintenance tools.
+New to Soterios?
 
-## Main Features
+Start here:
 
-### 🛡️ Security Dashboard
-View your overall system security status including:
+1. Install Soterios
+2. Complete the first launch setup
+3. Run an initial security scan
+4. Review your system security status
+
+📥 [Installation Guide](Installation.md)
+
+---
+
+# Core Features
+
+## 🛡️ Security Dashboard
+
+View your overall system security status:
 
 - Security health score
 - Active warnings
 - Scan status
-- Quarantine statistics
-- Real-time protection status
+- Protection status
+- Security recommendations
+
+Learn more:
+
+➡️ [Dashboard](Dashboard.md)
 
 ---
 
-### 🔍 Malware Scanning
+## 🔍 Malware Scanning
 
-Powered by ClamAV, Soterios supports:
+Scan your system using ClamAV:
 
 - Quick scans
 - Full system scans
 - Custom folder scans
 - Scan progress tracking
-- Scan cancellation
 - Threat quarantine
 - Scan reports
 
+Learn more:
+
+➡️ [Scanning](Scanning.md)
+
 ---
 
-### 📊 System Auditing
+## 📊 System Auditing
 
-Review important security settings:
+Review important Windows security settings:
 
 - Windows Defender status
 - User Account Control (UAC)
@@ -54,11 +71,15 @@ Review important security settings:
 - Secure Boot status
 - PowerShell security policies
 
+Learn more:
+
+➡️ [System Audits](Audits.md)
+
 ---
 
-### ⚙️ System Tools
+## ⚙️ System Tools
 
-Soterios includes maintenance and inspection tools:
+Maintain and inspect your computer:
 
 - Temporary file cleanup
 - Disk usage reports
@@ -68,95 +89,81 @@ Soterios includes maintenance and inspection tools:
 - Windows services reports
 - Network reports
 
+Learn more:
+
+➡️ [System Tools](System-Tools.md)
+
 ---
 
-### 🔌 Process & Network Monitoring
+## 🔌 Process & Network Monitoring
 
-Inspect what's running on your system:
+Inspect system activity:
 
+- Running processes
 - Process risk ranking
 - CPU and memory usage
 - Active network connections
 - Network interface activity
 
+Learn more:
+
+➡️ [Process & Network Monitoring](Process-and-Network-Monitoring.md)
+
 ---
 
-### 🔐 Password Security
+## 🔐 Password Security
 
-Tools for improving password safety:
+Improve account security:
 
-- Secure password generator
-- Password strength checking
+- Secure password generation
+- Password strength analysis
 - Known breach checks
-- Privacy-preserving password lookup
+- Privacy-preserving password lookups
 
-Password breach checks use k-anonymity methods so your full password is never sent.
+Learn more:
+
+➡️ [Password Security](Password-Security.md)
 
 ---
 
 # Privacy
 
-Soterios is designed with a local-first approach.
+Soterios follows a local-first design.
 
-## Data Collection
-
-Soterios does not collect:
+Security analysis happens on your device, and Soterios does not collect:
 
 - Usage analytics
 - Telemetry
 - Personal system information
 - Scan history uploads
 
-Security analysis happens locally on your device.
+Learn more:
 
-## External Services
-
-Some features require optional external requests:
-
-| Feature | Service |
-|---|---|
-| Malware definitions | ClamAV updates |
-| Password breach checks | Have I Been Pwned |
-| Email breach checks | XposedOrNot |
-
-These requests only happen when you use the related features.
-
----
-
-# Getting Started
-
-## Installation
-
-Download the latest release from GitHub:
-
-- Windows → `.exe` installer
-
----
-
-## First Launch
-
-After installing:
-
-1. Open Soterios
-2. Review the Dashboard
-3. Run an initial scan
-4. Review any security recommendations
-5. Explore available tools
+➡️ [Privacy and Security](Privacy-and-Security.md)
 
 ---
 
 # Documentation
 
-More wiki pages:
+## User Guides
 
-- [Installation Guide](Installation)
-- [Using the Dashboard](Dashboard)
-- [Running Scans](Scanning)
-- [Quarantine Management](Quarantine)
-- [System Audits](Audits)
-- [Privacy & Security](Privacy)
-- [Troubleshooting](Troubleshooting)
-- [Development Guide](Development)
+- [Installation Guide](Installation.md)
+- [Dashboard](Dashboard.md)
+- [Running Scans](Scanning.md)
+- [Quarantine Management](Quarantine.md)
+- [System Audits](Audits.md)
+- [System Tools](System-Tools.md)
+- [Process and Network Monitoring](Process-and-Network-Monitoring.md)
+- [Password Security](Password-Security.md)
+
+## Support
+
+- [Troubleshooting](Troubleshooting.md)
+- [Glossary](Glossary.md)
+
+## Development
+
+- [Development Guide](Development.md)
 
 ---
 
@@ -172,12 +179,4 @@ You can help by:
 - Submitting code changes
 - Reviewing security improvements
 
-See the contribution guidelines in the repository for more information.
-
----
-
-# About Soterios
-
-Soterios is built to provide a simple, transparent way for users to understand and maintain their systems without sacrificing privacy.
-
-Thank you for supporting the project.
+See the [Development Guide](Development.md) for more information.

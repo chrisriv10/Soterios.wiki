@@ -8,6 +8,7 @@ Version-controlled wiki source for [Soterios](https://github.com/chrisriv10/Sote
 - [Dashboard](Dashboard) — health score, status cards, workflow
 - [Malware Scanning](Scanning) — scan types, scheduling, reports, cancellation
 - [Quarantine](Quarantine) — restore, delete, bulk actions
+- [Windows Debloat](Windows-Debloat) — review and remove optional Store apps for the current user
 - [System Audits](Audits) — Windows security checks
 - [System Tools](System-Tools) — maintenance utilities
 - [Process and Network Monitoring](Process-and-Network-Monitoring) — processes, connections, firewall
